@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conoce las habitaciones y comodidades del Hotel Edificio Torrico en Quevedo.">
+  <title>Hotel Edificio Torrico · Quevedo</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="iconos/estrella.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="pub-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio">
+        <span class="logo" aria-hidden="true">ET</span>
+        <span><strong>HOTEL EDIFICIO TORRICO</strong><small>HOSPEDAJES · QUEVEDO</small></span>
+      </a>
+      <nav aria-label="Menú principal">
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#habitaciones">Habitaciones</a></li>
+          <li><a href="#servicios">Comodidades</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a class="nav-cta" href="#solicitud">Consultar estadía</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section id="inicio" class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Estancia con calidez en Quevedo</p>
+        <h1>Un lugar para descansar de verdad</h1>
+        <p class="lead">Bienvenido al Hotel Edificio Torrico. Disfruta comodidad, atención cercana y una estadía pensada para que te sientas como en casa.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="#habitaciones">Conocer habitaciones</a>
+          <a class="btn btn-light" href="#servicios">Ver comodidades</a>
+        </div>
+      </div>
+    </section>
+    <section class="benefits" aria-labelledby="beneficios-titulo">
+      <div class="wrap section-pad">
+        <h2 id="beneficios-titulo" class="section-heading">Una estadía a tu medida</h2>
+        <div class="benefit-grid">
+          <article class="benefit">
+            <img src="iconos/estrella.svg" alt="" width="36" height="36">
+            <div><h3>Descanso que se siente</h3><p>Espacios cómodos para recargar energías.</p></div>
+          </article>
+          <article class="benefit">
+            <img src="iconos/atencion.svg" alt="" width="36" height="36">
+            <div><h3>Atención cercana</h3><p>Servicio de calidad, con las tres B: bueno, bonito y barato.</p></div>
+          </article>
+          <article class="benefit">
+            <img src="iconos/ubicacion.svg" alt="" width="36" height="36">
+            <div><h3>Ubicación conveniente</h3><p>Tu punto de partida en Quevedo.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="habitaciones" class="wrap section-pad">
+      <p class="eyebrow">Nuestras habitaciones</p>
+      <h2>Comodidad pensada para cada viajero</h2>
+      <p class="section-intro">Habitaciones equipadas con aire acondicionado, internet y cable. Consulta disponibilidad y tarifas directamente con el hotel.</p>
+      <div class="room-grid">
+        <article class="room-card">
+          <img class="room-photo" src="img/habitacion-11.jpg" alt="Vista de la habitación simple del Edificio Torrico" loading="lazy" width="640" height="426">
+          <div class="room-body"><h3>Simple</h3><p>Una alternativa para quienes viajan solos.</p><a class="btn btn-outline" data-habitacion="simple" href="#solicitud">Consultar habitación simple</a></div>
+        </article>
+        <article class="room-card">
+          <img class="room-photo" src="img/habitacion-16.jpg" alt="Vista de la habitación doble del Edificio Torrico" loading="lazy" width="640" height="426">
+          <div class="room-body"><h3>Doble</h3><p>Un espacio para compartir la estadía.</p><a class="btn btn-outline" data-habitacion="doble" href="#solicitud">Consultar habitación doble</a></div>
+        </article>
+        <article class="room-card">
+          <img class="room-photo" src="img/habitacion-7.jpg" alt="Vista de la suite del Edificio Torrico" loading="lazy" width="640" height="426">
+          <div class="room-body"><h3>Suite</h3><p>Comodidad para una estadía especial.</p><a class="btn btn-outline" data-habitacion="suite" href="#solicitud">Consultar suite</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="servicios" class="services">
+      <div class="wrap section-pad">
+        <p class="eyebrow">Para una estadía mejor</p>
+        <h2>Todo lo esencial, con atención cercana</h2>
+        <p>Disfruta las comodidades incluidas en tu estadía.</p>
+        <div class="service-grid">
+          <article><img src="iconos/recepcion.svg" alt="" width="40" height="40"><h3>Recepción</h3><p>Atención cercana durante tu visita.</p></article>
+          <article><img src="iconos/wifi.svg" alt="" width="40" height="40"><h3>Wi-Fi</h3><p>Conectividad para trabajar o descansar.</p></article>
+          <article><img src="iconos/ducha.svg" alt="" width="40" height="40"><h3>Ducha</h3><p>Agua caliente para tus noches frías.</p></article>
+          <article><img src="iconos/estacionamiento.svg" alt="" width="40" height="40"><h3>Estacionamiento</h3><p>Consulta disponibilidad al reservar.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="solicitud" class="wrap section-pad">
+      <p class="eyebrow">Planifica tu visita</p>
+      <h2>Solicitud de hospedaje</h2>
+      <p class="section-intro">Completa tus datos para simular una consulta. Este formulario académico no envía datos ni confirma reservas.</p>
+      <form id="form-solicitud" class="form-card" method="post">
+        <fieldset>
+          <legend>Datos del huésped</legend>
+          <div class="form-grid">
+            <div class="field"><label for="nombre">Nombres y apellidos (obligatorio)</label><input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="3" maxlength="100"></div>
+            <div class="field"><label for="correo">Correo electrónico (obligatorio)</label><input id="correo" name="correo" type="email" autocomplete="email" required maxlength="120"></div>
+            <div class="field"><label for="telefono">Teléfono (10 dígitos, obligatorio)</label><input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9]{10}" maxlength="10" required></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Detalles de la estadía</legend>
+          <div class="form-grid">
+            <div class="field"><label for="entrada">Fecha de entrada (obligatorio)</label><input id="entrada" name="entrada" type="date" required></div>
+            <div class="field"><label for="salida">Fecha de salida (obligatorio)</label><input id="salida" name="salida" type="date" required></div>
+            <div class="field"><label for="personas">Número de huéspedes (1 a 10)</label><input id="personas" name="personas" type="number" min="1" max="10" step="1" required></div>
+            <div class="field"><label for="tipo">Tipo de habitación (obligatorio)</label><select id="tipo" name="tipo" required><option value="">Selecciona una opción</option><option value="simple">Simple</option><option value="doble">Doble</option><option value="suite">Suite</option></select></div>
+            <div class="field field-wide"><label for="comentario">Comentario adicional (opcional)</label><textarea id="comentario" name="comentario" rows="3" maxlength="300"></textarea></div>
+          </div>
+        </fieldset>
+        <noscript><p>Activa JavaScript para probar la validación y la simulación.</p></noscript>
+        <button class="btn btn-vino" type="submit" disabled>Validar solicitud</button>
+        <p id="estado-solicitud" class="status" role="status"></p>
+      </form>
+    </section>
+    <section id="talleres" class="demo-section">
+      <div class="wrap section-pad">
+        <p class="eyebrow">Práctica de Aplicaciones Web</p>
+        <h2>Talleres y actividades (demostración)</h2>
+        <p class="section-intro">Consulta datos ficticios de organizadores desde la API pública JSONPlaceholder. No representan eventos ni personal del hotel.</p>
+        <button id="btn-talleres" class="btn btn-vino" type="button">Ver talleres</button>
+        <p id="estado-api" class="status" role="status"></p>
+        <div id="tarjetas-talleres" class="api-grid"></div>
+      </div>
+    </section>
+    <section id="contacto" class="wrap section-pad contact-grid">
+      <div>
+        <p class="eyebrow">Nosotros y contacto</p>
+        <h2>Hospitalidad que se siente cercana</h2>
+        <p>En Edificio Torrico te recibimos con una atención cercana y espacios cómodos para que disfrutes tu estadía y quieras volver.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Estamos para ayudarte</h3>
+        <address>
+          <p><strong>Dirección</strong><br>Vía a Valencia y Salvador Allende</p>
+          <p><strong>Teléfono</strong><br><a href="tel:+593969917848">0969917848</a></p>
+          <p><strong>Ubicación</strong><br>Quevedo, Los Ríos, Ecuador</p>
+        </address>
+      </div>
+    </section>
+  </main>
+  <footer class="pub-footer">
+    <div class="wrap footer-inner">
+      <strong>HOTEL EDIFICIO TORRICO</strong>
+      <nav aria-label="Menú de pie de página">
+        <ul class="nav-list"><li><a href="#inicio">Inicio</a></li><li><a href="#habitaciones">Habitaciones</a></li><li><a href="#servicios">Comodidades</a></li><li><a href="#contacto">Contacto</a></li></ul>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
