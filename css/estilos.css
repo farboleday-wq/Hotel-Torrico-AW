@@ -1,1 +1,116 @@
-
+/* Hotel Edificio Torrico: versión pública, mobile-first. */
+:root {
+  --vino: #4b0708;
+  --vino-oscuro: #3d0304;
+  --marino: #0f1f33;
+  --dorado: #e1be78;
+  --dorado-oscuro: #765016;
+  --crema: #fbf9f5;
+  --blanco: #fff;
+  --texto: #1e293b;
+  --texto-suave: #475569;
+  --borde: #a5a0a0;
+  --foco: #1263a5;
+  --espacio: 1rem;
+  --radio: 0.875rem;
+  --fuente: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin: 0; background: var(--crema); color: var(--texto); font: 1rem/1.6 var(--fuente); }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+p { margin: 0 0 var(--espacio); }
+h1, h2, h3 { line-height: 1.22; color: var(--marino); margin: 0 0 0.75rem; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.65rem; }
+h3 { font-size: 1.12rem; }
+.wrap { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: var(--espacio); }
+.section-pad { padding-block: 2.5rem; }
+.section-intro { color: var(--texto-suave); max-width: 72ch; }
+.section-heading { font-size: 1.4rem; }
+.eyebrow { color: var(--dorado-oscuro); font-weight: 750; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.55rem; }
+.skip-link { position: absolute; z-index: 10; top: 0.5rem; left: 0.5rem; background: var(--blanco); color: var(--marino); padding: 0.65rem 1rem; transform: translateY(-180%); }
+.skip-link:focus { transform: none; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 4px; }
+.hero :focus-visible, .services :focus-visible, .pub-footer :focus-visible { outline-color: var(--dorado); }
+.pub-header { background: var(--blanco); border-bottom: 1px solid var(--borde); }
+.header-inner { display: flex; flex-direction: column; align-items: flex-start; gap: 0.65rem; padding-block: 0.8rem; }
+.brand { display: flex; gap: 0.65rem; align-items: center; text-decoration: none; color: var(--marino); }
+.brand strong { font-size: 0.78rem; display: block; }
+.brand small { font-size: 0.72rem; display: block; color: var(--texto-suave); }
+.logo { background: var(--vino); color: var(--blanco); display: grid; place-items: center; border-radius: 0.45rem; flex: 0 0 2.4rem; height: 2.4rem; font-weight: 800; }
+.nav-list { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.65rem; list-style: none; padding: 0; margin: 0; }
+.nav-list a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.25rem; font-size: 0.9rem; font-weight: 650; text-decoration: none; }
+.nav-list a:hover { text-decoration: underline; }
+.nav-list .nav-cta { background: var(--vino); color: var(--blanco); padding: 0.45rem 0.85rem; border-radius: 0.45rem; }
+.hero { color: var(--blanco); background: linear-gradient(90deg, rgba(15,31,51,0.93), rgba(15,31,51,0.79)), url("../img/edificio-torrico.jpg") center / cover no-repeat; }
+.hero-inner { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-height: 410px; padding-block: 3rem; }
+.hero h1, .services h2, .services h3 { color: var(--blanco); }
+.hero .eyebrow, .services .eyebrow { color: var(--dorado); }
+.hero .lead { max-width: 56ch; font-size: 1.08rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.65rem 1rem; border: 2px solid transparent; border-radius: 0.45rem; font: 700 0.95rem/1.3 var(--fuente); text-align: center; text-decoration: none; cursor: pointer; }
+.btn:hover { text-decoration: underline; }
+.btn-gold { background: var(--dorado); color: var(--marino); }
+.btn-light { color: var(--blanco); border-color: var(--blanco); background: var(--marino); }
+.btn-vino { background: var(--vino); color: var(--blanco); }
+.btn-outline { border-color: var(--vino); color: var(--vino); background: var(--blanco); }
+button:disabled { cursor: wait; background: var(--texto-suave); color: var(--blanco); }
+.benefits { background: var(--blanco); }
+.benefit-grid, .room-grid, .service-grid, .form-grid, .api-grid, .contact-grid { display: grid; grid-template-columns: minmax(0,1fr); gap: 1rem; }
+.benefit { display: flex; align-items: flex-start; gap: 0.75rem; }
+.benefit img { flex-shrink: 0; background: var(--crema); padding: 0.3rem; width: 42px; height: 42px; border-radius: 50%; }
+.benefit p, .room-body p { color: var(--texto-suave); margin: 0; }
+.room-card, .form-card, .contact-card, .api-card { background: var(--blanco); border: 1px solid var(--borde); border-radius: var(--radio); box-shadow: 0 4px 15px rgba(15,31,51,0.06); overflow: hidden; }
+.room-photo { width: 100%; height: 210px; object-fit: cover; }
+.room-body { padding: 1rem; display: flex; flex-direction: column; gap: 0.75rem; }
+.room-body h3 { margin: 0; }
+.room-body .btn { align-self: flex-start; }
+.services { background: var(--vino); color: var(--blanco); }
+.service-grid article { padding: 1.1rem; background: var(--vino-oscuro); border: 1px solid var(--dorado); border-radius: var(--radio); }
+.service-grid img { padding: 0.35rem; background: var(--dorado); border-radius: 0.6rem; margin-bottom: 0.85rem; }
+.service-grid p { margin: 0; }
+.form-card { padding: 1rem; }
+fieldset { border: 0; margin: 0 0 1.4rem; padding: 0; min-width: 0; }
+legend { font-weight: 750; color: var(--marino); margin-bottom: 0.85rem; }
+.field { display: flex; flex-direction: column; gap: 0.35rem; min-width: 0; }
+.field label { font-weight: 650; }
+.field input, .field select, .field textarea { font: inherit; color: var(--texto); background: var(--blanco); width: 100%; min-width: 0; min-height: 44px; border: 1px solid #667085; padding: 0.6rem 0.65rem; border-radius: 0.45rem; }
+.field textarea { resize: vertical; }
+.status { font-weight: 650; margin: 0.8rem 0 0; overflow-wrap: anywhere; }
+.status:empty { margin: 0; }
+.status[data-error="true"] { color: #a31616; }
+.demo-section { background: #f2ebde; border-block: 1px solid var(--borde); }
+.api-grid { margin-top: 1rem; }
+.api-grid:empty { display: none; }
+.api-card { padding: 1rem; overflow-wrap: anywhere; }
+.api-card p { margin: 0; color: var(--texto-suave); }
+.contact-grid { align-items: start; }
+.contact-card { padding: 1.1rem; }
+address { font-style: normal; }
+address p:last-child { margin-bottom: 0; }
+.pub-footer { background: var(--marino); color: var(--blanco); }
+.footer-inner { padding-block: 1rem; display: flex; flex-direction: column; gap: 0.75rem; }
+@media (min-width: 768px) {
+  :root { --espacio: 1.5rem; }
+  h1 { font-size: 2.65rem; }
+  h2 { font-size: 2rem; }
+  .hero-inner { min-height: 455px; }
+  .section-pad { padding-block: 3.25rem; }
+  .benefit-grid, .room-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .service-grid, .form-grid, .api-grid, .contact-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .field-wide { grid-column: 1 / -1; }
+  .form-card { padding: 1.5rem; }
+  .footer-inner { flex-direction: row; justify-content: space-between; align-items: center; }
+}
+@media (min-width: 1024px) {
+  .header-inner { flex-direction: row; align-items: center; justify-content: space-between; }
+  h1 { font-size: 3.4rem; max-width: 20ch; }
+  .hero-inner { min-height: 500px; }
+  .service-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .api-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto; }
+}
